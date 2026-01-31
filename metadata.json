@@ -1,0 +1,5 @@
+{
+  "name": "Executive CV Enhancer",
+  "description": "A professional CV viewer and enhancer that uses Gemini AI to polish career descriptions and profiles with an executive-level aesthetic.",
+  "requestFramePermissions": []
+}
